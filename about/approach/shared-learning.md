@@ -30,8 +30,7 @@ Existing treasury solution builders will often have a limited amount of time to 
 
 **Lost learnings from failed or pivoted projects**
 
-Treasury systems are complex and require ongoing iteration and improvement. Ideas can often be trialled and then discarded once the outcomes do not produce the desired result. As each ecosystem executes these experiments in parallel it will be easy for those learnings to get lost by not being documented. A lack of available learnings on what approaches haven’t worked for other ecosystems can lead to situations where different ecosystems end up adopting a similar and ineffective approach due to the lack of available evidence that covers the issues these certain approaches may have.\
-
+Treasury systems are complex and require ongoing iteration and improvement. Ideas can often be trialled and then discarded once the outcomes do not produce the desired result. As each ecosystem executes these experiments in parallel it will be easy for those learnings to get lost by not being documented. A lack of available learnings on what approaches haven’t worked for other ecosystems can lead to situations where different ecosystems end up adopting a similar and ineffective approach due to the lack of available evidence that covers the issues these certain approaches may have.<br>
 
 **Isolated learning & duplicated efforts**
 

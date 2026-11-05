@@ -4,7 +4,11 @@ description: Overview about the Web3 Association
 
 # 👋 About W3A
 
-<figure><img src=".gitbook/assets/web3-association-title.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/web3-association-header.png" alt=""><figcaption></figcaption></figure>
+
+{% hint style="warning" %}
+**Out of date documentation** - Since spending time on Web3 analysis we have broadened our focus and now have been working on economic and political analysis. This resource has not been updated to reflect this broader focus.
+{% endhint %}
 
 
 
