@@ -23,7 +23,7 @@ jobs:
       - name: Verify Mintlify MDX, images, and docs.json match web-3-association/
         run: python3 scripts/sync_to_mintlify.py --check
 
-      - name: Lint Mintlify MDX pages for edited GitBook sources
+      - name: Lint Mintlify MDX pages for edited GitBook sources (no new errors)
         if: github.event_name == 'pull_request'
         run: |
           BASE_SHA="${{ github.event.pull_request.base.sha }}"
@@ -32,15 +32,52 @@ jobs:
             echo "No GitBook markdown pages changed in this PR."
             exit 0
           fi
-          TARGET_MDX=$(python3 -c '
-          import sys
+          CHANGED_MD="$CHANGED_MD" python3 - "$BASE_SHA" <<'PY'
+          import os, subprocess, sys, tempfile
+          from pathlib import Path
           sys.path.insert(0, "scripts")
           from sync_to_mintlify import md_rel_to_mdx_rel
-          for line in sys.stdin:
+
+          base_sha = sys.argv[1]
+          targets = []
+          for line in os.environ.get("CHANGED_MD", "").splitlines():
               p = line.strip()
-              if not p.startswith("web-3-association/"): continue
-              print(md_rel_to_mdx_rel(p[len("web-3-association/"):]))
-          ' <<< "$CHANGED_MD")
-          echo "Linting synced MDX pages:"
-          echo "$TARGET_MDX"
-          echo "$TARGET_MDX" | xargs perl scripts/mintlify_check.pl --warn
+              if p.startswith("web-3-association/"):
+                  targets.append(md_rel_to_mdx_rel(p[len("web-3-association/"):]))
+
+          def lint_count(path: str) -> tuple[int, str]:
+              res = subprocess.run(
+                  ["perl", "scripts/mintlify_check.pl", "--warn", path],
+                  capture_output=True, text=True
+              )
+              errs = sum(1 for l in res.stdout.splitlines() if l.startswith("  ERROR "))
+              return errs, res.stdout
+
+          failed = False
+          for mdx in sorted(set(targets)):
+              head_errs, head_out = lint_count(mdx)
+              base_show = subprocess.run(
+                  ["git", "show", f"{base_sha}:{mdx}"],
+                  capture_output=True, text=True
+              )
+              if base_show.returncode != 0:
+                  # Newly added page must have 0 errors
+                  base_errs = 0
+              else:
+                  with tempfile.NamedTemporaryFile("w", suffix=".mdx", delete=False) as tmp:
+                      tmp.write(base_show.stdout)
+                      tmp_path = tmp.name
+                  base_errs, _ = lint_count(tmp_path)
+                  Path(tmp_path).unlink(missing_ok=True)
+
+              print(head_out.strip())
+              if head_errs > base_errs:
+                  print(f"FAIL: {mdx} introduced {head_errs - base_errs} new error(s) (base={base_errs}, head={head_errs})")
+                  failed = True
+              elif head_errs < base_errs:
+                  print(f"IMPROVED: {mdx} reduced errors from {base_errs} to {head_errs}")
+              else:
+                  print(f"OK: {mdx} has {head_errs} error(s) (unchanged from base={base_errs})")
+
+          sys.exit(1 if failed else 0)
+          PY

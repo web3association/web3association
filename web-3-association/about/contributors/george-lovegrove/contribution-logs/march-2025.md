@@ -42,4 +42,4 @@ Web3 economy resources
 
 Treasury income resources
 
-* [Income approaches](https://income.treasuries.io/approaches/income-approaches)
+* [Income approaches](https://income.web3treasuries.org/approaches/income-approaches)
