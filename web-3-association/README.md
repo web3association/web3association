@@ -1,5 +1,5 @@
 ---
-description: Overview about the Web3 Association
+description: Overview about the Web3 Association.
 ---
 
 # 👋 About W3A
@@ -14,7 +14,7 @@ description: Overview about the Web3 Association
 
 ⭐ **Mission**
 
-Fixing the incentives with Web3.&#x20;
+Fixing the incentives with Web3.
 
 
 
