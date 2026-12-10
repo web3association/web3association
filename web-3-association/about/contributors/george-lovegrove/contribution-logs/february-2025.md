@@ -28,7 +28,7 @@ description: Contributions for February 2025
 **Domains**
 
 * [money.web3economy.io](https://money.web3economy.io)
-* [governance.treasuries.io](https://governance.treasuries.io/)
+* [governance.web3treasuries.org](https://governance.web3treasuries.org/)
 * [web3economy.io](https://web3economy.io/)
 * [docs.web3economy.io](https://docs.web3economy.io)
 
@@ -54,7 +54,7 @@ Money resources
 
 Funding process governance
 
-* [Voting delegation](https://governance.treasuries.io/voting/voting-delegation)
+* [Voting delegation](https://governance.web3treasuries.org/voting/voting-delegation)
 
 Web3 economy resources
 

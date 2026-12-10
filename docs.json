@@ -103,10 +103,9 @@
       {
         "group": "Educational Resources",
         "pages": [
-          "educational-resources/web3-economy",
-          "educational-resources/treasuries",
-          "educational-resources/contributors",
-          "educational-resources/contributionism"
+          "educational-resources/web3-treasuries",
+          "educational-resources/economy-2",
+          "educational-resources/politics-2"
         ]
       }
     ]

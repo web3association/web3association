@@ -50,7 +50,6 @@
 
 ## Educational Resources
 
-* [Web3 Economy](https://web3economy.io/)
-* [Treasuries](https://treasuries.io)
-* [Contributors](https://contributors.org)
-* [Contributionism](https://contributionism.io)
+* [Web3 Treasuries](https://web3treasuries.org)
+* [Economy 2](https://economy2.org)
+* [Politics 2](https://politics2.org)

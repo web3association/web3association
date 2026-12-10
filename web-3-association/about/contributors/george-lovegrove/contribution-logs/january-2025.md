@@ -20,5 +20,5 @@ description: Contributions for January 2025
 Treasury income resources
 
 * [Income approaches](../../../approach/contribution-outcomes/)
-* [Transaction fee approaches](https://income.treasuries.io/approaches/transaction-fee-approaches)
+* [Transaction fee approaches](https://income.web3treasuries.org/approaches/transaction-fee-approaches)
 * [Wealth tax approaches](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/zQLAwDu1M3Ts4d7syiK4/)
