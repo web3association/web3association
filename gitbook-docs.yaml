@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Web3 Association
+  structure:
+    - type: space
+      key: space-1
+      title: Web3 Association
+      path: web-3-association
+      default: true
+      content:
+        directory: ./web-3-association
