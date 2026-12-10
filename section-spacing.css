@@ -1,0 +1,5 @@
+/* Leave one extra body-text line before headings and standalone bold labels
+   that follow another block in the page body. */
+#content.mdx-content > * + :is(h1, h2, h3, h4, h5, h6, .standalone-bold-heading) {
+  padding-block-start: 1.75rem;
+}

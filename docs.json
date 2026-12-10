@@ -1,0 +1,288 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Web3 Association",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#346DDB",
+    "light": "#346DDB",
+    "dark": "#2CB97D"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "About",
+        "pages": [
+          "about/readme",
+          "about/focus",
+          {
+            "group": "💡 Approach",
+            "root": "about/approach",
+            "pages": [
+              "about/approach/shared-learning",
+              {
+                "group": "🤲 Contribution outcomes",
+                "root": "about/approach/contribution-outcomes",
+                "pages": [
+                  "about/approach/contribution-outcomes/open-source-software-overview",
+                  "about/approach/contribution-outcomes/standards-overview"
+                ]
+              },
+              {
+                "group": "🏃‍♂️ Contribution process",
+                "root": "about/approach/contribution-process",
+                "pages": [
+                  "about/approach/contribution-process/creating-the-right-environment"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "🗺️ Roadmap",
+            "root": "about/roadmap",
+            "pages": [
+              "about/roadmap/current-roadmap-plan",
+              "about/roadmap/other-areas-of-focus"
+            ]
+          },
+          {
+            "group": "👨‍👩‍👧‍👦 Contributors",
+            "root": "about/contributors",
+            "pages": [
+              {
+                "group": "🧑 George Lovegrove",
+                "root": "about/contributors/george-lovegrove",
+                "pages": [
+                  {
+                    "group": "Contribution logs",
+                    "root": "about/contributors/george-lovegrove/contribution-logs",
+                    "pages": [
+                      "about/contributors/george-lovegrove/contribution-logs/july-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/june-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/may-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/april-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/march-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/february-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/january-2025",
+                      "about/contributors/george-lovegrove/contribution-logs/december-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/november-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/october-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/september-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/august-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/july-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/june-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/may-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/april-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/march-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/february-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/january-2024",
+                      "about/contributors/george-lovegrove/contribution-logs/december-2023",
+                      "about/contributors/george-lovegrove/contribution-logs/november-2023",
+                      "about/contributors/george-lovegrove/contribution-logs/october-2023",
+                      "about/contributors/george-lovegrove/contribution-logs/september-2023",
+                      "about/contributors/george-lovegrove/contribution-logs/august-2023"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "about/links-and-contact-information"
+        ]
+      },
+      {
+        "group": "Services",
+        "pages": [
+          "services/readme-1",
+          "services/web3-treasury-consulting"
+        ]
+      },
+      {
+        "group": "Educational Resources",
+        "pages": [
+          "educational-resources/web3-economy",
+          "educational-resources/treasuries",
+          "educational-resources/contributors",
+          "educational-resources/contributionism"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/web-3-association",
+      "destination": "/about/readme"
+    },
+    {
+      "source": "/web-3-association/about/readme",
+      "destination": "/about/readme"
+    },
+    {
+      "source": "/web-3-association/about/focus",
+      "destination": "/about/focus"
+    },
+    {
+      "source": "/web-3-association/about/approach",
+      "destination": "/about/approach"
+    },
+    {
+      "source": "/web-3-association/about/approach/shared-learning",
+      "destination": "/about/approach/shared-learning"
+    },
+    {
+      "source": "/web-3-association/about/approach/contribution-outcomes",
+      "destination": "/about/approach/contribution-outcomes"
+    },
+    {
+      "source": "/web-3-association/about/approach/contribution-outcomes/open-source-software-overview",
+      "destination": "/about/approach/contribution-outcomes/open-source-software-overview"
+    },
+    {
+      "source": "/web-3-association/about/approach/contribution-outcomes/standards-overview",
+      "destination": "/about/approach/contribution-outcomes/standards-overview"
+    },
+    {
+      "source": "/web-3-association/about/approach/contribution-process",
+      "destination": "/about/approach/contribution-process"
+    },
+    {
+      "source": "/web-3-association/about/approach/contribution-process/creating-the-right-environment",
+      "destination": "/about/approach/contribution-process/creating-the-right-environment"
+    },
+    {
+      "source": "/web-3-association/about/roadmap",
+      "destination": "/about/roadmap"
+    },
+    {
+      "source": "/web-3-association/about/roadmap/current-roadmap-plan",
+      "destination": "/about/roadmap/current-roadmap-plan"
+    },
+    {
+      "source": "/web-3-association/about/roadmap/other-areas-of-focus",
+      "destination": "/about/roadmap/other-areas-of-focus"
+    },
+    {
+      "source": "/web-3-association/about/contributors",
+      "destination": "/about/contributors"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove",
+      "destination": "/about/contributors/george-lovegrove"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/july-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/july-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/june-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/june-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/may-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/may-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/april-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/april-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/march-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/march-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/february-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/february-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/january-2025",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/january-2025"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/december-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/december-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/november-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/november-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/october-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/october-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/september-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/september-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/august-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/august-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/july-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/july-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/june-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/june-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/may-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/may-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/april-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/april-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/march-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/march-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/february-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/february-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/january-2024",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/january-2024"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/december-2023",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/december-2023"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/november-2023",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/november-2023"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/october-2023",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/october-2023"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/september-2023",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/september-2023"
+    },
+    {
+      "source": "/web-3-association/about/contributors/george-lovegrove/contribution-logs/august-2023",
+      "destination": "/about/contributors/george-lovegrove/contribution-logs/august-2023"
+    },
+    {
+      "source": "/web-3-association/about/links-and-contact-information",
+      "destination": "/about/links-and-contact-information"
+    },
+    {
+      "source": "/web-3-association/services/readme-1",
+      "destination": "/services/readme-1"
+    },
+    {
+      "source": "/web-3-association/services/web3-treasury-consulting",
+      "destination": "/services/web3-treasury-consulting"
+    }
+  ]
+}
