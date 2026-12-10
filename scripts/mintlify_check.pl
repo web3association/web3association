@@ -72,7 +72,8 @@ for my $f (sort @files) {
     next if $in_code;
     $err->($n, 'blank line holds spaces or tabs') if $s =~ /^[ \t]+$/;
     $err->($n, 'spacer entity or character (&nbsp; &#x20; zero-width) instead of a truly empty line')
-      if $s =~ /&nbsp;|&#x20;|&#160;|\x{200B}|\x{200C}|\x{200D}|\x{FEFF}|\x{00A0}/;
+      if $s =~ /&nbsp;|&#x20;|&#160;|\x{200B}|\x{200C}|\x{FEFF}|\x{00A0}/
+      || $s =~ /^\s*\x{200D}+\s*$/;
     $err->($n, '<br> used as a spacer') if $s =~ /^\s*<br\s*\/?>\s*$/i;
     $err->($n, 'H1 in the body; the page title belongs in frontmatter') if $s =~ /^# /;
     $err->($n, 'bold H2 heading') if $s =~ /^##\s+\*\*/;

@@ -41,6 +41,21 @@ BODY_URL_REWRITES = (
     ("https://docs.treasuries.io", "https://docs.web3treasuries.org"),
 )
 
+# Convert GitBook Markdown emoji shortcodes to Unicode emoji for Mintlify MDX
+EMOJI_SHORTCODES = {
+    ":family:": "👨‍👩‍👧‍👦",
+    ":bird:": "🐦",
+    ":briefcase:": "💼",
+    r":man\_technologist:": "👨‍💻",
+    ":man_technologist:": "👨‍💻",
+    ":computer:": "💻",
+    ":e-mail:": "📧",
+    r":heavy\_multiplication\_x:": "✖️",
+    ":heavy_multiplication_x:": "✖️",
+    r":video\_camera:": "📹",
+    ":video_camera:": "📹",
+}
+
 # Preserve live-site URL overrides on external link stubs
 EXTERNAL_URL_OVERRIDES = {
     "https://web3economy.io/": "https://economy2.org/",
@@ -129,6 +144,12 @@ def parse_gitbook_frontmatter(raw: str) -> tuple[dict[str, str], str]:
     return meta, body
 
 
+def normalize_shortcodes(text: str) -> str:
+    for code, emoji in EMOJI_SHORTCODES.items():
+        text = text.replace(code, emoji)
+    return text
+
+
 def extract_title_and_body(
     md_text: str, summary_title: str | None, fallback_title: str
 ) -> tuple[str, str, str]:
@@ -140,9 +161,9 @@ def extract_title_and_body(
     h1_title = None
     m = re.match(r"^#\s+(.+?)\n+", body)
     if m:
-        h1_title = strip_leading_emoji(m.group(1))
+        h1_title = normalize_shortcodes(m.group(1).strip())
         body = body[m.end() :]
-    title = summary_title or h1_title or fallback_title
+    title = normalize_shortcodes((summary_title or h1_title or fallback_title).strip())
     return title, description, body
 
 
@@ -238,8 +259,9 @@ def convert_markdown_to_mdx(
         flags=re.S,
     )
 
-    # 5. Normalize <br> to <br /> for MDX
+    # 5. Normalize <br> to <br /> and GitBook emoji shortcodes to Unicode for MDX
     body = re.sub(r"<br\s*>", "<br />", body, flags=re.I)
+    body = normalize_shortcodes(body)
 
     # 6. Rewrite relative internal markdown links to root-relative Mintlify routes
     def repl_md_link(match: re.Match[str]) -> str:
@@ -307,7 +329,7 @@ def parse_summary(summary_text: str) -> tuple[list[dict], list[tuple[str, str, s
         item = re.match(r"^(\s*)\*\s+\[([^\]]+)\]\(([^)]+)\)\s*$", line)
         if item and current_group_name is not None:
             indent = len(item.group(1))
-            label = strip_leading_emoji(item.group(2))
+            label = normalize_shortcodes(item.group(2).strip())
             target = item.group(3).strip()
             if target.startswith("<") and target.endswith(">"):
                 target = target[1:-1]
@@ -365,7 +387,7 @@ def build_desired_outputs() -> tuple[dict[str, str], dict[str, bytes]]:
         m = re.match(r"^\s*\*\s+\[([^\]]+)\]\(([^)]+)\)\s*$", line)
         if not m:
             continue
-        label = strip_leading_emoji(m.group(1))
+        label = normalize_shortcodes(m.group(1).strip())
         target = m.group(2).strip()
         if target.startswith("<") and target.endswith(">"):
             target = target[1:-1]

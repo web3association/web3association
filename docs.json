@@ -19,12 +19,12 @@
           "about/readme",
           "about/focus",
           {
-            "group": "Approach",
+            "group": "💡 Approach",
             "root": "about/approach",
             "pages": [
               "about/approach/shared-learning",
               {
-                "group": "Contribution outcomes",
+                "group": "🤲 Contribution outcomes",
                 "root": "about/approach/contribution-outcomes",
                 "pages": [
                   "about/approach/contribution-outcomes/open-source-software-overview",
@@ -32,7 +32,7 @@
                 ]
               },
               {
-                "group": "Contribution process",
+                "group": "🏃‍♂️ Contribution process",
                 "root": "about/approach/contribution-process",
                 "pages": [
                   "about/approach/contribution-process/creating-the-right-environment"
@@ -41,7 +41,7 @@
             ]
           },
           {
-            "group": "Roadmap",
+            "group": "🗺️ Roadmap",
             "root": "about/roadmap",
             "pages": [
               "about/roadmap/current-roadmap-plan",
@@ -49,11 +49,11 @@
             ]
           },
           {
-            "group": "Contributors",
+            "group": "👨‍👩‍👧‍👦 Contributors",
             "root": "about/contributors",
             "pages": [
               {
-                "group": "George Lovegrove",
+                "group": "🧑 George Lovegrove",
                 "root": "about/contributors/george-lovegrove",
                 "pages": [
                   {
