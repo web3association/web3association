@@ -1,5 +1,4 @@
 # Exclude GitBook source directory and repo tooling from Mintlify publishing
 web-3-association/
 gitbook-docs.yaml
-scripts/
 .github/
