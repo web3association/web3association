@@ -6,7 +6,7 @@ description: Contributions for March 2024.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -18,11 +18,11 @@ description: Contributions for March 2024.
 * Website: Created a treasury income page to add new education resources
 * Communication: Reached out to entire industry to share and discuss open source contributor funding process proposal
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
@@ -31,7 +31,7 @@ Income resources
 * [Income approaches](https://income.web3treasuries.org/approaches/income-approaches)
 * [Transaction fee approaches](https://income.web3treasuries.org/approaches/transaction-fee-approaches)
 
-
+<br>
 
 **Videos**
 
@@ -41,7 +41,7 @@ Contributor proposal videos
 * [Tech comparison with Web3](https://youtu.be/f3fP2bjf6rY)
 * [Open source contributor funding](https://youtu.be/NHKEMhQJ9d4)
 
-
+<br>
 
 **Systems & operation**
 

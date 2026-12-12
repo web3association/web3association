@@ -6,7 +6,7 @@ description: Contributions for October 2023.
 
 **Contribution duration -** Full month
 
-
+<br>
 
 ## Overview
 
@@ -15,11 +15,11 @@ description: Contributions for October 2023.
 * Made improvements to existing analysis
 * Created suggestions for how the Project Catalyst funding process could be improved
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 

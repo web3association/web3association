@@ -6,7 +6,7 @@ description: Contributions for February 2024.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -18,11 +18,11 @@ description: Contributions for February 2024.
 * Websites: Setup new website for contributor resources.
 * Design: All websites and resource design assets have been overhauled with an improved design.
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
@@ -40,7 +40,7 @@ Contributor resources
 
 * [Open source contributor funding process proposal](https://docs.contributors.org/about)
 
-
+<br>
 
 **Systems & operation**
 

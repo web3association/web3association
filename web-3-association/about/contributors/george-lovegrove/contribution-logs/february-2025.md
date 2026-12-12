@@ -6,7 +6,7 @@ description: Contributions for February 2025.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -25,11 +25,11 @@ description: Contributions for February 2025.
 * Web3 Economy domain: Added a new website front page to direct people towards resources about the Web3 economy.
 * Web3 economic development roadmap: Created a priority list of things that need to be developed to fix the global economy with Web3.
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Domains**
 
@@ -38,7 +38,7 @@ description: Contributions for February 2025.
 * web3economy.io
 * docs.web3economy.io
 
-
+<br>
 
 **Documents**
 

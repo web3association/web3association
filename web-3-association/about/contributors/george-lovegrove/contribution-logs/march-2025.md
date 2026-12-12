@@ -6,7 +6,7 @@ description: Contributions for March 2025.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -22,11 +22,11 @@ description: Contributions for March 2025.
 * Financial liquidity incentive options: Listing all of the financial liquidity incentive options that a Web3 network has and determining which ones are most suitable for the network coin.
 * Interest: Updated the money resources after some feedback from Josh Sidman about the resources that cover Silvio Gesell's theories around demurrage
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 

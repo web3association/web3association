@@ -6,7 +6,7 @@ description: Contributions for August 2023.
 
 **Contribution duration -** Full month
 
-
+<br>
 
 ## Overview
 
@@ -15,11 +15,11 @@ description: Contributions for August 2023.
 * Created a high level operating process to help with thinking about how treasury systems operate and then applied this to disbursement to better think about its operating process.
 * Created further analysis about the disbursement operating process to cover areas such as rate of change, ranking of importance, delegation of disbursement decisions and complexity of the different operating processes involved in disbursement.
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
@@ -42,7 +42,7 @@ Disbursement resources
 * [Delegating disbursement process decisions](https://funding.web3treasuries.org/process/disbursement-operating-process/delegating-process-decisions)
 * [Disbursement process complexity](https://funding.web3treasuries.org/process/disbursement-operating-process/process-complexity)
 
-
+<br>
 
 **Systems & operation**
 

@@ -6,18 +6,18 @@ description: Contributions for November 2024.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
 * Economic model: Finished the first version of the economic model called contributionism
 * Economic theory: Started learning about different economic theories such as Georgism and Gesselism.
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
