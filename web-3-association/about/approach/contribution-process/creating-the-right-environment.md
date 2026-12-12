@@ -1,7 +1,7 @@
 ---
 description: >-
   Potential factors to consider that can help create the right type of
-  environment for a learning based approach to work more effectively
+  environment for a learning based approach to work more effectively.
 ---
 
 # 🪴 Creating the right environment

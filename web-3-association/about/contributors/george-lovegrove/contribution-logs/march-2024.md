@@ -1,22 +1,22 @@
 ---
-description: Contributions for March 2024
+description: Contributions for March 2024.
 ---
 
 # March 2024
 
-**Contribution duration** - Full month
+**Contribution duration**: Full month
 
 
 
 ## Overview
 
-* Current funding landscape video - Added a video covering contributor proposal content
-* Tech comparison with Web3 video - Added a video covering contributor proposal content
-* Open source contributor funding video - Added a video covering contributor proposal content
-* Income approaches - Compared different approaches that treasuries could use to generate income
-* Transaction fee approaches - Compared different approaches for handling transaction fees
-* Website - Created a treasury income page to add new education resources
-* Communication - Reached out to entire industry to share and discuss open source contributor funding process proposal
+* Current funding landscape video: Added a video covering contributor proposal content
+* Tech comparison with Web3 video: Added a video covering contributor proposal content
+* Open source contributor funding video: Added a video covering contributor proposal content
+* Income approaches: Compared different approaches that treasuries could use to generate income
+* Transaction fee approaches: Compared different approaches for handling transaction fees
+* Website: Created a treasury income page to add new education resources
+* Communication: Reached out to entire industry to share and discuss open source contributor funding process proposal
 
 
 
@@ -45,4 +45,4 @@ Contributor proposal videos
 
 **Systems & operation**
 
-* [income.web3treasuries.org](https://income.web3treasuries.org) - Setup GitBook resource page
+* [income.web3treasuries.org](https://income.web3treasuries.org): Setup GitBook resource page

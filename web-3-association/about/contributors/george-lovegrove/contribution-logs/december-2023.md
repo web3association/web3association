@@ -1,22 +1,22 @@
 ---
-description: Contributions for December 2023
+description: Contributions for December 2023.
 ---
 
 # December 2023
 
-**Contribution duration** - Full month
+**Contribution duration**: Full month
 
 
 
-## **Overview**
+## Overview
 
-* Contribution approaches - Exploring the different approaches for enabling contributors to submit information into a disbursement process.
-* Voter preferences & opinions - Understanding the importance of enabling voters to express their preferences and opinions at all times throughout disbursement.
-* Contributor vs voter idea selection - A comparison looking at the differences between having contributors or voters handle idea selection.
-* Voter outcome influence - Looking at how the amount of influence a voter has on the outcome can change depending on the requirements and needs of the decision being made.
-* Contribution verification approaches - Exploring how the efforts made by contributors could be verified to ensure that the outcomes generated are as intended.
-* Incentive approaches - Exploring how and where the incentives could be attached in disbursement and the implications and trade offs of these different approaches.
-* Updates to all resources - Fixed a number of typos and made wording and structure improvements.
+* Contribution approaches: Exploring the different approaches for enabling contributors to submit information into a disbursement process.
+* Voter preferences & opinions: Understanding the importance of enabling voters to express their preferences and opinions at all times throughout disbursement.
+* Contributor vs voter idea selection: A comparison looking at the differences between having contributors or voters handle idea selection.
+* Voter outcome influence: Looking at how the amount of influence a voter has on the outcome can change depending on the requirements and needs of the decision being made.
+* Contribution verification approaches: Exploring how the efforts made by contributors could be verified to ensure that the outcomes generated are as intended.
+* Incentive approaches: Exploring how and where the incentives could be attached in disbursement and the implications and trade offs of these different approaches.
+* Updates to all resources: Fixed a number of typos and made wording and structure improvements.
 
 
 

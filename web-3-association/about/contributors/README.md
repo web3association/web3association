@@ -1,7 +1,7 @@
 ---
 description: >-
   The contributors involved in supporting the Web 3 Association contribution
-  outcomes
+  outcomes.
 ---
 
 # 👨‍👩‍👧‍👦 Contributors

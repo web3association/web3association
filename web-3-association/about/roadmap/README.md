@@ -1,7 +1,7 @@
 ---
 description: >-
   Our current roadmap plan with what we're working on and a list of other areas
-  of focus that we might prioritise in the future
+  of focus that we might prioritise in the future.
 ---
 
 # 🗺 Roadmap

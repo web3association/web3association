@@ -1,7 +1,7 @@
 ---
 description: >-
   Overview of the importance of open source software and the benefits of its
-  usage and integration
+  usage and integration.
 ---
 
 # 💻 Open Source Software Overview
@@ -12,7 +12,7 @@ Open source software is typically developed by a community of developers who wor
 
 
 
-### **Benefits of open source software**
+## Benefits of open source software
 
 
 
@@ -76,7 +76,7 @@ The amount of education, training and resources that are made available to help 
 
 
 
-### **Other factors to consider**
+## Other factors to consider
 
 
 
@@ -86,7 +86,7 @@ For standards that get widely adopted it becomes increasingly important to consi
 
 
 
-### Examples of **well known or widely adopted open source software**
+## Examples of well known or widely adopted open source software
 
 
 
