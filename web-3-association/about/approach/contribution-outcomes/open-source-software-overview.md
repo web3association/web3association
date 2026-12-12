@@ -4,7 +4,7 @@ description: >-
   usage and integration.
 ---
 
-# 💻 Open Source Software Overview
+# 💻 Open source software overview
 
 Open source software is when the source code is made available to the public, allowing anyone to view, modify, and distribute the software. Open sourcing software can help with the promotion of collaboration and sharing of solutions to different problems.
 

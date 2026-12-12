@@ -4,7 +4,7 @@ description: >-
   of focus that we might prioritise in the future.
 ---
 
-# 🗺 Roadmap
+# 🗺️ Roadmap
 
 {% content-ref url="current-roadmap-plan.md" %}
 [current-roadmap-plan.md](current-roadmap-plan.md)
