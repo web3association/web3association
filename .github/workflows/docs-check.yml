@@ -17,4 +17,4 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - uses: web3association/docs-tooling@c9930abd7809a1b0438b4050dd2d131fe5fe2882
+      - uses: web3association/docs-tooling@ac725100ae49d282764bcb814ee1541888e5293b
