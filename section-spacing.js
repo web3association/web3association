@@ -1,16 +1,39 @@
 (() => {
+  function isStandaloneBoldParagraph(paragraph) {
+    if (!paragraph.querySelector('strong')) return false;
+
+    let hasBoldText = false;
+    const nonBoldTexts = [];
+    const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const parent = node.parentElement;
+      if (parent && parent.closest('svg')) continue;
+      const text = node.textContent.trim();
+      if (!text) continue;
+      if (parent && parent.closest('strong')) {
+        hasBoldText = true;
+      } else {
+        nonBoldTexts.push(text);
+      }
+    }
+
+    if (!hasBoldText) return false;
+    if (nonBoldTexts.length === 0) return true;
+    return nonBoldTexts.length === 1 && nonBoldTexts[0] === ':' &&
+      paragraph.textContent.trim().endsWith(':');
+  }
+
   function markStandaloneBoldHeadings() {
     const paragraphs = document.querySelectorAll(
-      '#content.mdx-content > :is(p, [data-as="p"]):has(> strong:only-child)'
+      '#content.mdx-content > :is(p, [data-as="p"])'
     );
 
     for (const paragraph of paragraphs) {
-      const bold = paragraph.firstElementChild;
-      const standalone = Boolean(bold.textContent.trim()) &&
-        Array.from(paragraph.childNodes).every(node =>
-          node === bold || (node.nodeType === Node.TEXT_NODE && !node.textContent.trim())
-        );
-      paragraph.classList.toggle('standalone-bold-heading', standalone);
+      paragraph.classList.toggle(
+        'standalone-bold-heading',
+        isStandaloneBoldParagraph(paragraph)
+      );
     }
   }
 
