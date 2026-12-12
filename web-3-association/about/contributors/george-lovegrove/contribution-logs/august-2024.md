@@ -45,8 +45,8 @@ Contributor funding experiment example
 Treasury resources
 
 * [Purpose & responsibilities](https://docs.web3treasuries.org/treasuries/purpose-and-responsibilities): Updated
-* [Impact of treasuries](https://docs.web3treasuries.org/treasuries/impact-of-treasuries): Updated
-* [Functional processes](https://docs.web3treasuries.org/treasuries/functional-processes): Updated
-* [Opportunities & concerns](https://docs.web3treasuries.org/web3-treasuries/opportunities-and-concerns): Updated
-* [Operating process](https://docs.web3treasuries.org/web3-treasuries/operating-process): Updated
+* [Impact of treasuries](https://docs.web3treasuries.org/treasuries/how-treasuries-affect-peoples-lives): Updated
+* [Functional processes](https://docs.web3treasuries.org/treasuries/income-operation-and-disbursement): Updated
+* [Opportunities & concerns](https://docs.web3treasuries.org/problems-and-opportunities/how-web3-can-improve-treasuries): Updated
+* [Operating process](https://docs.web3treasuries.org/running-and-improving-a-treasury/operating-process): Updated
 * [Funding responsibilities](https://docs.web3treasuries.org/web3-treasuries/funding-responsibilities): Updated
