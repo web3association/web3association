@@ -1,16 +1,16 @@
 ---
-description: An overview of what standards are and the benefits of adopting them
+description: An overview of what standards are and the benefits of adopting them.
 ---
 
 # 📄 Standards overview
 
-"A standard is an agreed-upon way of doing things. It can be a product specification, a process for producing a good or service, or a process for undertaking any other form of economic activity, such as supplying goods or services." - [Economic benefits of standards, BSI](https://www.bsigroup.com/en-GB/standards/benefits-of-using-standards/research-reports/).
+"A standard is an agreed-upon way of doing things. It can be a product specification, a process for producing a good or service, or a process for undertaking any other form of economic activity, such as supplying goods or services."—[Economic benefits of standards, BSI](https://www.bsigroup.com/en-GB/standards/benefits-of-using-standards/research-reports/).
 
 Standards are crucial in modern-day life, as many of them are integrated into the products and services we use daily. Various organisations aid in creating, maintaining, and adopting standards on a national or even international scale. One example organisation that assists with internationally adopted standards is the [International Standards Organisation (ISO)](https://www.iso.org/).
 
 
 
-### **Benefits of using standards**
+## Benefits of using standards
 
 Standards provide a myriad of benefits to the communities that adopt them.
 
@@ -52,7 +52,7 @@ Standards help with defining best practices, processes and guidelines to follow 
 
 
 
-### Other factors to consider
+## Other factors to consider
 
 
 
@@ -74,7 +74,7 @@ Open source software is an important part of implementing and integrating digita
 
 
 
-### Examples of widely adopted **standards**
+## Examples of widely adopted standards
 
 Hundreds of standards have been adopted globally that have provided significant benefit to how society functions and how we collectively can deliver better products and services.
 

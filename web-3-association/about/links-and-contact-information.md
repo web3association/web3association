@@ -1,3 +1,7 @@
+---
+description: Where to follow the Web3 Association and how to get in touch.
+---
+
 # 💬 Links & contact information
 
 * :heavy\_multiplication\_x: [X](https://twitter.com/W3Association)

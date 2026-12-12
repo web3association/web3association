@@ -1,10 +1,10 @@
 ---
-description: Contributions for September 2023
+description: Contributions for September 2023.
 ---
 
 # September 2023
 
-**Contribution duration** - Full month
+**Contribution duration**: Full month
 
 
 
@@ -19,7 +19,7 @@ description: Contributions for September 2023
 
 
 
-## **Contribution outputs**
+## Contribution outputs
 
 
 
@@ -61,4 +61,4 @@ General updates
 
 **Systems & operation**
 
-* [suggestions.web3treasuries.org](https://suggestions.web3treasuries.org/) - Setup documentation for treasury suggestions
+* suggestions.web3treasuries.org: Setup documentation for treasury suggestions

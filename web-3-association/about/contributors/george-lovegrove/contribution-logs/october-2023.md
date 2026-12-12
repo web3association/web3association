@@ -1,5 +1,5 @@
 ---
-description: Contributions for October 2023
+description: Contributions for October 2023.
 ---
 
 # October 2023
@@ -8,16 +8,16 @@ description: Contributions for October 2023
 
 
 
-## **Overview**
+## Overview
 
 * Analysed how incentives could be used across each of the disbursement processes
-* Analysed how idea costs could be handled for when independent disbursement processes are used&#x20;
+* Analysed how idea costs could be handled for when independent disbursement processes are used
 * Made improvements to existing analysis
 * Created suggestions for how the Project Catalyst funding process could be improved
 
 
 
-## **Contribution outputs**
+## Contribution outputs
 
 
 
@@ -32,5 +32,5 @@ Disbursement resources
 * [Idea incentives](https://funding.web3treasuries.org/ideas/idea-incentives)
 * [Execution incentives](https://funding.web3treasuries.org/execution/execution-incentives)
 * [Approaches for handling idea costs](https://funding.web3treasuries.org/ideas/approaches-for-handling-idea-costs)
-* [Disbursement approaches](https://funding.web3treasuries.org/disbursement-process/disbursement-approaches) - Updated
+* [Disbursement approaches](https://funding.web3treasuries.org/disbursement-process/disbursement-approaches): Updated
   * [Approaches for developing knowledge sources](https://funding.web3treasuries.org/disbursement-process/disbursement-approaches/approaches-for-developing-knowledge-sources)

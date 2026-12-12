@@ -1,16 +1,16 @@
 ---
-description: Contributions for September 2024
+description: Contributions for September 2024.
 ---
 
 # September 2024
 
-**Contribution duration** - Full month
+**Contribution duration**: Full month
 
 
 
 ## Overview
 
-* Economic model - Continued our work on new economic model
+* Economic model: Continued our work on new economic model
 
 
 

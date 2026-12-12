@@ -1,5 +1,5 @@
 ---
-description: Contributions for August 2023
+description: Contributions for August 2023.
 ---
 
 # August 2023
@@ -10,7 +10,7 @@ description: Contributions for August 2023
 
 ## Overview
 
-* Setup the initial documentation websites on [web3treasuries.org](https://web3treasuries.org)
+* Setup the initial documentation websites on web3treasuries.org
 * Added some initial overview resources talking about existing treasury systems and then comparing them with Web3 treasury systems covering areas such as the problems, differences, opportunities and concerns.
 * Created a high level operating process to help with thinking about how treasury systems operate and then applied this to disbursement to better think about its operating process.
 * Created further analysis about the disbursement operating process to cover areas such as rate of change, ranking of importance, delegation of disbursement decisions and complexity of the different operating processes involved in disbursement.
@@ -46,5 +46,5 @@ Disbursement resources
 
 **Systems & operation**
 
-* [web3treasuries.org](https://web3treasuries.org) - Setup GitBook documentation website for general treasury educational resources
-* [funding.web3treasuries.org](https://funding.web3treasuries.org/) - Setup GitBook documentation for disbursement educational resources
+* web3treasuries.org: Setup GitBook documentation website for general treasury educational resources
+* [funding.web3treasuries.org](https://funding.web3treasuries.org/): Setup GitBook documentation for disbursement educational resources

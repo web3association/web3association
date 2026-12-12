@@ -1,7 +1,7 @@
 ---
 description: >-
   Why the Web3 Association is focused on supporting and improving treasury
-  systems across Web3 ecosystems
+  systems across Web3 ecosystems.
 ---
 
 # 🎯 Focus
@@ -10,7 +10,7 @@ The main focus for the Web3 Association in the short term has been to help with 
 
 
 
-## **Why focus on treasury systems?**
+## Why focus on treasury systems?
 
 Treasury systems help with the storage, management and distribution of assets owned by a community. Existing governments and institutions as well as many emerging Web3 projects are all examples of communities both large and small that rely on effective treasury systems to manage how funds are collected and distributed to most effectively benefit their communities.
 
@@ -20,7 +20,7 @@ Web3 ecosystems have an opportunity to improve and expand on the lessons learnt 
 
 
 
-## **The opportunity to improve treasury systems**
+## The opportunity to improve treasury systems
 
 Some simple math can helps to highlight the amount of opportunity there is to create impact through contributions that help improve treasury systems across Web3 ecosystems.
 
