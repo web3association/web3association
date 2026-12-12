@@ -6,7 +6,7 @@ description: Recording of any contribution outputs and efforts in each month.
 
 The creation of contribution logs has been paused for the moment.
 
-
+<br>
 
 ## 2025
 
@@ -38,7 +38,7 @@ The creation of contribution logs has been paused for the moment.
 [january-2025.md](january-2025.md)
 {% endcontent-ref %}
 
-
+<br>
 
 ## 2024
 
@@ -90,7 +90,7 @@ The creation of contribution logs has been paused for the moment.
 [january-2024.md](january-2024.md)
 {% endcontent-ref %}
 
-
+<br>
 
 ## 2023
 

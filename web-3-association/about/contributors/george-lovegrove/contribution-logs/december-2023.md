@@ -6,7 +6,7 @@ description: Contributions for December 2023.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -18,11 +18,11 @@ description: Contributions for December 2023.
 * Incentive approaches: Exploring how and where the incentives could be attached in disbursement and the implications and trade offs of these different approaches.
 * Updates to all resources: Fixed a number of typos and made wording and structure improvements.
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 

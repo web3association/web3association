@@ -6,7 +6,7 @@ description: Contributions for November 2023.
 
 **Contribution duration**: 4 days
 
-
+<br>
 
 ## Overview
 
@@ -16,11 +16,11 @@ description: Contributions for November 2023.
 * Disbursement resources: Updated disbursement documentation structure
 * Communicated with many Web3 ecosystems and offered support to help with improving their own disbursement processes!
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 

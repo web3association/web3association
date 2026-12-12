@@ -6,7 +6,7 @@ description: Contributions for September 2023.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -17,11 +17,11 @@ description: Contributions for September 2023.
 * Analysed different idea ownership approaches
 * Added some initial treasury suggestions based off the analysis so far
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
@@ -57,7 +57,7 @@ General updates
 
 * [Updated some existing pages](https://github.com/orgs/web3association/repositories)
 
-
+<br>
 
 **Systems & operation**
 

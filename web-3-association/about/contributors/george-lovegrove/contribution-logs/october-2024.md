@@ -6,17 +6,17 @@ description: Contributions for October 2024.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
 * Economic model: Continued our work on new economic model
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 

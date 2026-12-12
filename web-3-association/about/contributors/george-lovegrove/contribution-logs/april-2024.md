@@ -6,7 +6,7 @@ description: Contributions for April 2024.
 
 **Contribution duration -** Full month
 
-
+<br>
 
 ## Overview
 
@@ -16,11 +16,11 @@ description: Contributions for April 2024.
 * Idea token vs contributor network funding: Improved existing analysis by making an approach comparison with a number of factors being considered.
 * Communication: Shared individual contribution logs suggestion across a number of ecosystems
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
@@ -41,7 +41,7 @@ Treasury resources
   * [Idea token funding](https://funding.web3treasuries.org/approaches/token-funding-vs-network-funding/token-funding)
   * [Contributor network funding](https://funding.web3treasuries.org/approaches/token-funding-vs-network-funding/network-funding)
 
-
+<br>
 
 **Videos**
 

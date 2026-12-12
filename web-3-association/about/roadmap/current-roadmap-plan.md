@@ -8,7 +8,7 @@ description: >-
 
 The Web3 Association is focussed on providing support to existing teams that are building out their own treasury systems and processes. Two main areas of focus are the facilitation of experiments across the industry and by creating and improving our education resources to better document and share any insightful learnings made whilst researching and analysing what is happening across different ecosystems.
 
-
+<br>
 
 <figure><img src="../../.gitbook/assets/experiments-title.png" alt=""><figcaption></figcaption></figure>
 
@@ -20,7 +20,7 @@ We're particularly interested in supporting experiments that are focused on fund
 
 Beyond contributor funding processes we are also interested in supporting other forms of treasury experimentation. Reach out to us using any of our contact details if there is anything we can help with.
 
-
+<br>
 
 <figure><img src="../../.gitbook/assets/educational-resources.png" alt=""><figcaption></figcaption></figure>
 

@@ -10,7 +10,7 @@ The following are some example areas that are worth ongoing research and analysi
 
 <figure><img src="../../.gitbook/assets/treasury-focus-areas.jpg" alt=""><figcaption></figcaption></figure>
 
-
+<br>
 
 💰 **Income**
 
@@ -19,7 +19,7 @@ Exploring the ways an ecosystem's treasury could become sustainable over the lon
 * **Income approaches**: A Web3 ecosystems network could receive income from a number of different sources, each of these approaches can be important for helping an ecosystem grow or become sustainable over the long term.
 * **Taxation approaches**: Looking at the different approaches that could be used for network transaction fees.
 
-
+<br>
 
 ⚙️ **Operation**
 
@@ -30,7 +30,7 @@ Finding out how a treasury can be operated effectively so that an ecosystem can 
 * **System & Process Changes**: Treasury systems need to be able to change and adapt with improvements and parameter changes to keep up to date and keep functioning effectively. Common treasury systems parameters will need to be well defined so community members understand their implications and how potential changes could impact the management of the treasury and any funding processes. What thresholds and mechanisms are needed to enact any changes will also need to be considered.
 * **Mission, Principles & Values**: The mission, principles and values of a community can be documented to better inform internal and external community members what an ecosystem is trying to achieve and what is most valued. Other forms of documentation such as policies and guidelines will also need to be considered.
 
-
+<br>
 
 🎯 **Disbursement**
 

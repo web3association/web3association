@@ -6,7 +6,7 @@ description: Contributions for August 2024.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -15,11 +15,11 @@ description: Contributions for August 2024.
 * Treasury analysis updates: Updated the analysis in the treasuries and Web3 treasuries sections.
 * Economic model: Started working on a new economic model.
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 

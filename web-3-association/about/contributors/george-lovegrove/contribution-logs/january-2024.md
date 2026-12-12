@@ -6,7 +6,7 @@ description: Contributions for January 2024.
 
 **Contribution duration**: Full month
 
-
+<br>
 
 ## Overview
 
@@ -21,11 +21,11 @@ description: Contributions for January 2024.
 * Design: Added some documentation page headers
 * Analytics: Added Google analytics across GitBook and website
 
-
+<br>
 
 ## Contribution outputs
 
-
+<br>
 
 **Documents**
 
@@ -60,7 +60,7 @@ General updates
 
 * [Information structure and wording changes throughout resources](https://github.com/orgs/web3association/repositories)
 
-
+<br>
 
 **Systems & operation**
 
