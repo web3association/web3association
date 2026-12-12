@@ -28,13 +28,13 @@ description: Contributions for February 2024.
 
 Treasury resources
 
-* [Misaligned, partially aligned and fully aligned incentives](https://docs.web3treasuries.org/incentives/misaligned-partially-aligned-and-fully-aligned-incentives)
-* [Project token vs base network circular economies](https://docs.web3treasuries.org/incentives/project-token-vs-base-network-circular-economies)
+* [Misaligned, partially aligned and fully aligned incentives](https://docs.web3treasuries.org/web3-treasuries/aligning-incentives)
+* [Project token vs base network circular economies](https://funding.web3treasuries.org/approaches/token-funding-vs-network-funding)
 * [Treasury funding responsibilities](https://docs.web3treasuries.org/web3-treasuries/funding-responsibilities)
 
 Disbursement resources
 
-* [Self sovereign identity opportunities](https://funding.web3treasuries.org/contributors/self-sovereign-identity-opportunities)
+* [Self sovereign identity opportunities](https://funding.web3treasuries.org/contributions/self-sovereign-identity-opportunities)
 
 Contributor resources
 

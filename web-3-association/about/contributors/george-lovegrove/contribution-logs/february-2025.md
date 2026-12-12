@@ -62,7 +62,7 @@ Money resources
 
 Funding process governance
 
-* [Voting delegation](https://governance.web3treasuries.org/voting/voting-delegation)
+* [Voting delegation](https://governance.web3treasuries.org/approaches/voting-delegation)
 
 Web3 economy resources
 
