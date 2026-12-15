@@ -38,7 +38,7 @@ Disbursement resources
 
 Contributor resources
 
-* [Open source contributor funding process proposal](https://docs.contributors.org/about)
+* [Open source contributor funding process proposal](https://docs.contributors.org/)
 
 <br>
 
