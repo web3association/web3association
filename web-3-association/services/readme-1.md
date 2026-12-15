@@ -8,7 +8,7 @@ description: Contributor funding operator services.
 
 Our [funding analysis](https://funding.web3treasuries.org/) helped to highlight the opportunity for Web3 ecosystems to experiment with a contributor funding process.
 
-An [open source contributor funding proposal](https://docs.contributors.org/about) has been shared publicly to highlight the advantages of this suggested funding process.
+An [open source contributor funding proposal](https://docs.contributors.org/) has been shared publicly to highlight the advantages of this suggested funding process.
 
 The objectives, development roadmap and setup process for trialling a contributor funding process has been documented. An example contributor funding process resource is also available to showcase what the process could look like in practice.
 
